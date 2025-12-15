@@ -1,0 +1,18 @@
+# Ignore built binary
+main
+
+# Object files and editors
+*.o
+*.exe
+*~
+*.swp
+
+# Local editor and build folders
+.vscode/
+build/
+
+# Generated function docs (kept out of repo by user request)
+FUNCTIONS.md
+
+# Misc
+.DS_Store
